@@ -1,0 +1,8 @@
+clusrer_name = "example-aks1-srini091980"
+rg_loc = "West Europe"
+rg_name = "aks_terraform_rg"
+dns_prefix = "value"
+vm_size = "Standard_DS2_v2"
+node_resource_group = "aks_terraform_resources_rg"
+acr_name="sriniacr19800902"
+location="West Europe"
